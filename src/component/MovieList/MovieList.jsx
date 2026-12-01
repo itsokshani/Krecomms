@@ -25,7 +25,7 @@ const MovieList = ({
     const fetchMovies = async () => {
       try {
         const response = await fetch(
-          `http://127.0.0.1:5001/api/movies/${type}`
+          `https://krecomms.onrender.com/api/movies/${type}`
         );
 
         const data = await response.json();

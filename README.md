@@ -43,7 +43,7 @@ Start Flask:
 python app.py
 ```
 
-The backend runs at `http://127.0.0.1:5001`.
+The backend runs at `https://krecomms.onrender.com`.
 
 ## 2. Start the React frontend
 Open a SECOND terminal in the main project folder (the folder containing `package.json`):

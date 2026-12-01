@@ -6,7 +6,7 @@ const MovieCard = ({ movie, token, isFavorite, onFavoriteChange }) => {
     const toggleFavorite = async (e) => {
         e.preventDefault(); e.stopPropagation();
         if (!token) { onFavoriteChange("login"); return; }
-        const response = await fetch(`http://127.0.0.1:5001/api/favorites${isFavorite ? `/${movie.id}` : ""}`, {
+        const response = await fetch(`https://krecomms.onrender.com/api/favorites${isFavorite ? `/${movie.id}` : ""}`, {
             method: isFavorite ? "DELETE" : "POST",
             headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
             ...(isFavorite ? {} : { body: JSON.stringify(movie) })

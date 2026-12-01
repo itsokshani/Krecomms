@@ -9,7 +9,7 @@ import LoadingPage from "./component/Loadingpage/Loading";
 import Auth from "./component/Auth/Auth";
 import Favorites from "./component/Favorites/Favorites";
 
-const API = "http://127.0.0.1:5001";
+const API = "https://krecomms.onrender.com";
 
 const App = () => {
   const [showMovies, setShowMovies] = useState(false);
